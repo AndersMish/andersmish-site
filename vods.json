@@ -1,12 +1,14 @@
 {
   "channel": "andersmish",
-  "updated_at": "2026-11-29T18:35:32Z",
+  "updated_at": "2026-12-02T12:56:21Z",
   "source": "decapi.me/twitch/videos + Twitch Open Graph-metadata",
   "latest": {
     "id": "2944534373",
     "title": "Rolig søndag med prat og gaming | !discord",
     "url": "https://www.twitch.tv/videos/2944534373",
-    "duration_seconds": 0,
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/570e3497077a4f2fd0a2_andersmish_317378159446_1795977015//thumb/thumb0-320x180.jpg",
+    "thumbnail_large": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/570e3497077a4f2fd0a2_andersmish_317378159446_1795977015//thumb/thumb0-640x360.jpg",
+    "duration_seconds": 4380,
     "created_at": "2026-11-29T18:30:24Z"
   },
   "vods": [
@@ -14,7 +16,9 @@
       "id": "2944534373",
       "title": "Rolig søndag med prat og gaming | !discord",
       "url": "https://www.twitch.tv/videos/2944534373",
-      "duration_seconds": 0,
+      "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/570e3497077a4f2fd0a2_andersmish_317378159446_1795977015//thumb/thumb0-320x180.jpg",
+      "thumbnail_large": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/570e3497077a4f2fd0a2_andersmish_317378159446_1795977015//thumb/thumb0-640x360.jpg",
+      "duration_seconds": 4380,
       "created_at": "2026-11-29T18:30:24Z"
     },
     {
