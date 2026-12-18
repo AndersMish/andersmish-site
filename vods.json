@@ -1,6 +1,6 @@
 {
   "channel": "andersmish",
-  "updated_at": "2026-12-02T12:56:21Z",
+  "updated_at": "2026-12-18T06:18:45Z",
   "source": "decapi.me/twitch/videos + Twitch Open Graph-metadata",
   "latest": {
     "id": "2944534373",
@@ -56,15 +56,6 @@
       "thumbnail_large": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/306c12e20d2ae3da8537_andersmish_317057949141_1792425469//thumb/thumb0-640x360.jpg",
       "duration_seconds": 6850,
       "created_at": "2026-10-19T15:57:58Z"
-    },
-    {
-      "id": "2904297510",
-      "title": "NXT | Felix kjører bil og sånt | !discord !server !tiktok",
-      "url": "https://www.twitch.tv/videos/2904297510",
-      "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/3f27ab317db6bd744633_andersmish_317052465365_1792340193//thumb/thumb0-320x180.jpg",
-      "thumbnail_large": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/3f27ab317db6bd744633_andersmish_317052465365_1792340193//thumb/thumb0-640x360.jpg",
-      "duration_seconds": 10720,
-      "created_at": "2026-10-18T16:16:42Z"
     }
   ]
 }
