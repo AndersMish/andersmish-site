@@ -1,6 +1,6 @@
 {
   "channel": "andersmish",
-  "updated_at": "2026-12-20T05:55:56Z",
+  "updated_at": "2026-12-21T12:12:07Z",
   "source": "decapi.me/twitch/videos + Twitch Open Graph-metadata",
   "latest": {
     "id": "2944534373",
@@ -29,15 +29,6 @@
       "thumbnail_large": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/5a252bd2ada819df1905_andersmish_317111292502_1792684894//thumb/thumb0-640x360.jpg",
       "duration_seconds": 8530,
       "created_at": "2026-10-22T16:01:43Z"
-    },
-    {
-      "id": "2906848717",
-      "title": "NXT | Y-13 Vægle | !discord !server !tiktok",
-      "url": "https://www.twitch.tv/videos/2906848717",
-      "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/6c3234a86f66bc652181_andersmish_317105210710_1792598550//thumb/thumb0-320x180.jpg",
-      "thumbnail_large": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/6c3234a86f66bc652181_andersmish_317105210710_1792598550//thumb/thumb0-640x360.jpg",
-      "duration_seconds": 10430,
-      "created_at": "2026-10-21T16:02:39Z"
     }
   ]
 }
