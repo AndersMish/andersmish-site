@@ -1,6 +1,6 @@
 {
   "channel": "andersmish",
-  "updated_at": "2026-12-21T12:12:07Z",
+  "updated_at": "2026-12-22T09:53:34Z",
   "source": "decapi.me/twitch/videos + Twitch Open Graph-metadata",
   "latest": {
     "id": "2944534373",
@@ -20,15 +20,6 @@
       "thumbnail_large": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/570e3497077a4f2fd0a2_andersmish_317378159446_1795977015//thumb/thumb0-640x360.jpg",
       "duration_seconds": 4380,
       "created_at": "2026-11-29T18:30:24Z"
-    },
-    {
-      "id": "2907709586",
-      "title": "NXT | Felix Johansson | !discord !server !tiktok",
-      "url": "https://www.twitch.tv/videos/2907709586",
-      "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/5a252bd2ada819df1905_andersmish_317111292502_1792684894//thumb/thumb0-320x180.jpg",
-      "thumbnail_large": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/5a252bd2ada819df1905_andersmish_317111292502_1792684894//thumb/thumb0-640x360.jpg",
-      "duration_seconds": 8530,
-      "created_at": "2026-10-22T16:01:43Z"
     }
   ]
 }
